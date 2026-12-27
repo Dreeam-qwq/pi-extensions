@@ -1,0 +1,10 @@
+source,block,order,group,start,end,limitId,windowMins,resetsAt,step,before,t30,t90,t180,sent,reason
+loopback,1,AB,main,2026-12-27T18:29:08.892Z,2026-12-27T18:29:08.911Z,,,,,,,,,1,offline_no_meter
+loopback,1,AB,Z,2026-12-27T18:29:08.911Z,2026-12-27T18:29:08.912Z,,,,,,,,,0,offline_no_meter
+loopback,1,AB,A,2026-12-27T18:29:08.912Z,2026-12-27T18:29:08.914Z,,,,,,,,,1,offline_no_meter
+loopback,1,AB,B,2026-12-27T18:29:08.914Z,2026-12-27T18:29:08.916Z,,,,,,,,,1,offline_no_meter
+loopback,2,BA,main,2026-12-27T18:29:08.916Z,2026-12-27T18:29:08.917Z,,,,,,,,,1,offline_no_meter
+loopback,2,BA,Z,2026-12-27T18:29:08.917Z,2026-12-27T18:29:08.917Z,,,,,,,,,0,offline_no_meter
+loopback,2,BA,B,2026-12-27T18:29:08.917Z,2026-12-27T18:29:08.919Z,,,,,,,,,1,offline_no_meter
+loopback,2,BA,A,2026-12-27T18:29:08.919Z,2026-12-27T18:29:08.920Z,,,,,,,,,1,offline_no_meter
+subscription,0,,preflight,2026-12-27T18:29:09.314Z,2026-12-27T18:29:09.315Z,,,,,,,,,0,no_openai_codex_subscription
